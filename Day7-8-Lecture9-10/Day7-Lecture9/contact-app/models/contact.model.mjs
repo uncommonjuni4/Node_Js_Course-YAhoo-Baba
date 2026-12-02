@@ -1,6 +1,7 @@
-const mongoose =  require('mongoose');
+// const mongoose =  require('mongoose');
 
 
+import mongoose from 'mongoose';
 
 const contactScehma = mongoose.Schema({
 
@@ -31,6 +32,8 @@ const contactScehma = mongoose.Schema({
 
 
 
-const contactApp = mongoose.model("contact",contactScehma);
+const contactRoute = mongoose.model("contacts",contactScehma);
 
-module.exports = contactApp;
+// module.exports = contactApp;
+
+export default contactRoute;
