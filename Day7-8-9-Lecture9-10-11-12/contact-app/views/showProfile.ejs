@@ -1,0 +1,122 @@
+
+<%- include('partials/header.ejs') %>
+
+<div>
+    <main class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0 rounded-4">
+          
+          <!-- Card Header -->
+          <div class="card-header bg-white py-3 px-4 d-flex justify-content-between align-items-center border-bottom">
+            <h5 class="mb-0 fw-bold text-dark">
+              <i class="bi bi-person-vcard-fill text-primary me-2"></i>Contact Details
+            </h5>
+            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2">Profile View</span>
+          </div>           
+        
+
+
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+      <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+        
+        <!-- Top Header / Avatar Section -->
+        <div class="bg-primary bg-gradient text-white text-center py-4 px-3">
+          <div class="rounded-circle bg-white text-primary fw-bold fs-3 d-inline-flex align-items-center justify-content-center shadow-sm mb-2" style="width: 72px; height: 72px;">
+            <%= data.firstName ? data.firstName.charAt(0).toUpperCase() : '' %><%= data.lastName ? data.lastName.charAt(0).toUpperCase() : '' %>
+          </div>
+          <h4 class="fw-bold mb-0"><%= data.firstName %> <%= data.lastName %></h4>
+          <small class="text-white-50">Contact Details</small>
+        </div>
+
+        <!-- Profile Information Body -->
+        <div class="card-body p-4">
+          <div class="list-group list-group-flush">
+            
+            <!-- First Name -->
+            <div class="list-group-item px-0 py-3 d-flex align-items-center gap-3">
+              <div class="bg-light rounded-3 p-2 text-primary">
+                <i class="bi bi-person fs-5"></i>
+              </div>
+              <div>
+                <div class="text-muted small fw-semibold">First Name</div>
+                <div class="fw-medium text-dark"><%= data.firstName %></div>
+              </div>
+            </div>
+
+            <!-- Last Name -->
+            <div class="list-group-item px-0 py-3 d-flex align-items-center gap-3">
+              <div class="bg-light rounded-3 p-2 text-primary">
+                <i class="bi bi-person-badge fs-5"></i>
+              </div>
+              <div>
+                <div class="text-muted small fw-semibold">Last Name</div>
+                <div class="fw-medium text-dark"><%= data.lastName %></div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="list-group-item px-0 py-3 d-flex align-items-center gap-3">
+              <div class="bg-light rounded-3 p-2 text-primary">
+                <i class="bi bi-envelope fs-5"></i>
+              </div>
+              <div>
+                <div class="text-muted small fw-semibold">Email Address</div>
+                <a href="mailto:<%= data.email %>" class="fw-medium text-decoration-none text-dark">
+                  <%= data.email %>
+                </a>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="list-group-item px-0 py-3 d-flex align-items-center gap-3 border-bottom-0">
+              <div class="bg-light rounded-3 p-2 text-primary">
+                <i class="bi bi-telephone fs-5"></i>
+              </div>
+              <div>
+                <div class="text-muted small fw-semibold">Phone Number</div>
+                <a href="tel:<%= data.phone %>" class="fw-medium text-decoration-none text-dark">
+                  <%= data.phone %>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <hr class="my-3 text-muted">
+
+          <!-- Action Buttons -->
+          <div class="d-flex justify-content-between gap-2">
+            <a href="/" class="btn btn-light border px-4 rounded-pill">
+              <i class="bi bi-arrow-left me-1"></i> Back
+            </a>
+            <a href="/update/<%= data._id %>" class="btn btn-primary px-4 rounded-pill shadow-sm">
+              <i class="bi bi-pencil-square me-1"></i> Edit Contact
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+         
+          
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+</div>
+
+
+
+
+<%- include('partials/footer.ejs') %>
