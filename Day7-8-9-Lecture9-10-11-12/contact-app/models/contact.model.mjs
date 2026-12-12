@@ -3,9 +3,12 @@
 
 import mongoose from 'mongoose';
 
+import  monogosePageinate from 'mongoose-paginate-v2'
+
+
 const contactScehma = mongoose.Schema({
-
-
+    
+    
     firstName :
     {
         type: String
@@ -13,22 +16,28 @@ const contactScehma = mongoose.Schema({
     lastName :{
         type: String
     },
-
+    
     email :{
         type: String
     },
-
+    
     phone :{
         type: String
     },
-
+    
     Address:{
         type: String
     }
-
-
-
+    
+    
+    
 })
+
+
+contactScehma.plugin(monogosePageinate);
+
+
+
 
 
 

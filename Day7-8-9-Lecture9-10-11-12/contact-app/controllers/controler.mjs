@@ -14,10 +14,34 @@ export const getContact = async(req, res)=>{
 
    
 
-    const data =  await contactRoute.find();
+    // const data =  await contactRoute.find();
 
+    const {page =1 , limit =3} = req.query;
+
+    const option = {
+        page :parseInt(page),
+        limit : parseInt(limit)
+    };
+
+    const result=  await contactRoute.paginate({},option);
+
+
+    // res.send(result);
     // res.send(data)
-    res.render('home',{data})
+  res.render('home',{
+    
+   totalDocs:result.totalDocs,
+  limit: result.limit,
+  totalPages: result.totalPages,
+  page: result.page,
+  pagingCounter: result.pagingCounter,
+  hasPrevPage: result.hasPrevPage,
+  hasNextPage: result.hasNextPage,
+  prevPage: result.prevPage,
+  nextPage: result.nextPage,
+  data : result.docs
+
+}) ;
 
 
 //  res.json(data)
@@ -33,6 +57,7 @@ export const AddContact = (req,res)=>{
 
 
 }
+
 
 
 
