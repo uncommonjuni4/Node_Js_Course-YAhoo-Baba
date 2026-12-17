@@ -1,0 +1,23 @@
+{
+  "name": "session",
+  "version": "1.0.0",
+  "description": "Here all code of session   ",
+  "license": "ISC",
+  "author": "juni",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "^6.0.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongo-connect": "^0.0.6",
+    "mongoose": "^9.13.6",
+    "nodemon": "^3.1.14"
+  }
+}
